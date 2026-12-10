@@ -1,4 +1,4 @@
-# PlayStation Icons for Trackmania
+# Playstation Icons
 
 A small [Openplanet](https://openplanet.dev) plugin prototype for Trackmania (2020). It shows PlayStation button prompts when the game sees your DualSense as an XInput (Xbox) pad, as happens under Wine.
 
