@@ -10,7 +10,7 @@ If the game already shows PlayStation icons, you do not need this plugin. It has
 
 ## Status
 
-This is a **prototype written by an AI (Claude)** and tested on one setup: a DualSense over Bluetooth, Trackmania under Wine on macOS, Openplanet 1.29.14. The icons switched correctly in game. Rumble has not been confirmed with the plugin active.
+This is a **prototype written by an AI (Claude)** and tested on one setup: a DualSense over Bluetooth, Trackmania under Wine on macOS, Openplanet 1.29.14. The icons switched correctly in game, and rumble still works with the plugin active.
 
 - It is **unsigned**, so it only loads in Openplanet's **Developer** signature mode. That mode enables School Mode, which blocks leaderboard times and online play on most maps.
 - It is **not submitted to the Openplanet website**: the [plugin terms](https://openplanet.dev/docs/plugin-tos) do not allow mostly AI-generated plugins.
