@@ -1,4 +1,6 @@
 // Shows PlayStation button prompts for a pad the game sees as an XInput (Xbox) pad.
+// Fairly specific use case: mainly for macOS and Linux players running the game through Wine,
+// which can present a PlayStation controller as an Xbox one. Tested on macOS only.
 // Only the pad *type* reported to the UI is changed: inputs, bindings and rumble are untouched.
 
 [Setting name="Show PlayStation icons"]

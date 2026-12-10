@@ -2,6 +2,12 @@
 
 A small [Openplanet](https://openplanet.dev) plugin prototype for Trackmania (2020). It shows PlayStation button prompts when the game sees your DualSense as an XInput (Xbox) pad, as happens under Wine.
 
+## Who is this for?
+
+This is a fairly specific use case, mainly for **macOS and Linux** players who run Trackmania through Wine or a Wine-based tool (Sikarugir, CrossOver, Proton...). These tools can present a PlayStation controller to the game as an Xbox one, so the game shows Xbox icons.
+
+If the game already shows PlayStation icons, you do not need this plugin. It has only been tested on macOS so far, not on Linux.
+
 ## Status
 
 This is a **prototype written by an AI (Claude)** and tested on one setup: a DualSense over Bluetooth, Trackmania under Wine on macOS, Openplanet 1.29.14. The icons switched correctly in game. Rumble has not been confirmed with the plugin active.
