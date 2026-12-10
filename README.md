@@ -28,3 +28,7 @@ The game keeps a `CInputScriptPad` object for each controller, and the UI uses i
 5. restores the original type when it is disabled or unloaded.
 
 It does not write to inputs, bindings or rumble settings. All XInput pads are changed, including real Xbox controllers.
+
+## License
+
+[MIT](LICENSE)
